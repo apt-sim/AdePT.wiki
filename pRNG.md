@@ -1,1 +1,0 @@
-[pRNG requirements](https://github.com/apt-sim/AdePT/wiki/__host__-__device__-pRNG-implementation(s)-%5BEDITABLE%5D)
