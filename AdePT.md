@@ -23,6 +23,9 @@ Geant4 example implemented to allow calling AdePT like a fast simulation process
 * If proven efficient, add support for multi-event parallelism (track buffer filled from multiple Geant4 event threads)
 * Adapt workflow to support bidirectional data streams, adapt scheduling of stepping loop kernels to deal with the new conditions
 
+* add the possibility of reading 'input particle files' and transporting for example pions with Geant4 before handling them over to AdePT
+* add the possibility of sending back unhandled particles from AdePT to Geant4 
+ 
 ### June 2021
 
 First version magnetic field propagator for non-constant field implemented.
